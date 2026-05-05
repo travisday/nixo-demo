@@ -1,0 +1,28 @@
+# Dependencies & virtual envs
+node_modules/
+frontend/node_modules/
+backend/.venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Build artifacts
+frontend/build/
+frontend/.react-router/
+dist/
+
+# Test caches
+.pytest_cache/
+
+# Lock files (large, rarely useful for context)
+frontend/package-lock.json
+backend/uv.lock
+
+# Databases
+*.sqlite
+*.db
+
+# Logs
+*.log

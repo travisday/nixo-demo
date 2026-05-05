@@ -1,0 +1,28 @@
+[project]
+name = "nixo-fde-bot"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "slack-bolt>=1.28",
+    "aiohttp",
+    "fastapi>=0.135",
+    "uvicorn[standard]",
+    "python-dotenv",
+    "openai",
+    "aiosqlite",
+    "sqlite-vec",
+    "python-json-logger>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.24",
+]
+
+[tool.setuptools.packages.find]
+include = ["ai*", "db*", "integrations*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
